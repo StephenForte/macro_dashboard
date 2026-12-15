@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-14T21:00:08.905944+00:00",
+  "generated_at": "2026-12-15T03:00:10.473829+00:00",
   "trend_days": 14,
   "markets": {
     "CPI": {
       "contract_series": "KXCPIYOY-26DEC",
-      "latest_run": "2026-12-14T21:00:04.539446+00:00",
+      "latest_run": "2026-12-15T03:00:06.286701+00:00",
       "implied_mean": 3.3055,
-      "std_dev": 0.219,
-      "skewness": 5.0847,
-      "market_volume_usd": 1102153.0,
+      "std_dev": 0.2167,
+      "skewness": 5.2526,
+      "market_volume_usd": 1140664.0,
       "days_to_event": 29,
       "trend": [
         {
@@ -118,27 +118,33 @@
           "implied_mean": 3.3055,
           "std_dev": 0.219,
           "skewness": 5.0847
+        },
+        {
+          "timestamp": "2026-12-15T03:00:06.286701+00:00",
+          "implied_mean": 3.3055,
+          "std_dev": 0.2167,
+          "skewness": 5.2526
         }
       ],
       "distribution": [
         {
           "label": "3.2%\u20133.3%",
           "strike": 3.2,
-          "probability": 0.32,
-          "yes_price": 0.77,
+          "probability": 0.36,
+          "yes_price": 0.8,
           "volume": 0
         },
         {
           "label": "3.3%\u20133.4%",
           "strike": 3.3,
-          "probability": 0.3,
-          "yes_price": 0.45,
+          "probability": 0.31,
+          "yes_price": 0.44,
           "volume": 0
         },
         {
           "label": "3.1%\u20133.2%",
           "strike": 3.1,
-          "probability": 0.19,
+          "probability": 0.16,
           "yes_price": 0.96,
           "volume": 0
         }
@@ -157,11 +163,11 @@
     },
     "Core_CPI_MoM": {
       "contract_series": "KXCPICORE-26DEC",
-      "latest_run": "2026-12-14T21:00:04.539446+00:00",
-      "implied_mean": 0.1335,
-      "std_dev": 0.1267,
-      "skewness": 3.496,
-      "market_volume_usd": 201866.0,
+      "latest_run": "2026-12-15T03:00:06.286701+00:00",
+      "implied_mean": 0.1325,
+      "std_dev": 0.1254,
+      "skewness": 3.5884,
+      "market_volume_usd": 201872.0,
       "days_to_event": 29,
       "trend": [
         {
@@ -271,6 +277,12 @@
           "implied_mean": 0.1335,
           "std_dev": 0.1267,
           "skewness": 3.496
+        },
+        {
+          "timestamp": "2026-12-15T03:00:06.286701+00:00",
+          "implied_mean": 0.1325,
+          "std_dev": 0.1254,
+          "skewness": 3.5884
         }
       ],
       "distribution": [
@@ -291,7 +303,7 @@
         {
           "label": "0.2%\u20130.3%",
           "strike": 0.2,
-          "probability": 0.12,
+          "probability": 0.13,
           "yes_price": 0.16,
           "volume": 0
         }
@@ -310,19 +322,13 @@
     },
     "GDP": {
       "contract_series": "KXGDP-27JAN28",
-      "latest_run": "2026-12-14T21:00:04.539446+00:00",
+      "latest_run": "2026-12-15T03:00:06.286701+00:00",
       "implied_mean": 2.17,
       "std_dev": 0.9695,
       "skewness": -0.1741,
       "market_volume_usd": 104795.0,
       "days_to_event": 44,
       "trend": [
-        {
-          "timestamp": "2026-12-01T03:00:05.134130+00:00",
-          "implied_mean": 2.7025,
-          "std_dev": 1.0306,
-          "skewness": -0.8793
-        },
         {
           "timestamp": "2026-12-01T09:00:04.151848+00:00",
           "implied_mean": 2.7025,
@@ -652,6 +658,12 @@
           "implied_mean": 2.17,
           "std_dev": 0.9695,
           "skewness": -0.1741
+        },
+        {
+          "timestamp": "2026-12-15T03:00:06.286701+00:00",
+          "implied_mean": 2.17,
+          "std_dev": 0.9695,
+          "skewness": -0.1741
         }
       ],
       "distribution": [
@@ -683,19 +695,13 @@
     },
     "Recession": {
       "contract_series": "KXNBERRECESSQ",
-      "latest_run": "2026-12-14T21:00:04.539446+00:00",
+      "latest_run": "2026-12-15T03:00:06.286701+00:00",
       "implied_mean": 0.01,
       "std_dev": null,
       "skewness": null,
       "market_volume_usd": 539393.0,
       "days_to_event": 16,
       "trend": [
-        {
-          "timestamp": "2026-12-01T03:00:05.134130+00:00",
-          "implied_mean": 0.045,
-          "std_dev": null,
-          "skewness": null
-        },
         {
           "timestamp": "2026-12-01T09:00:04.151848+00:00",
           "implied_mean": 0.045,
@@ -1025,6 +1031,12 @@
           "implied_mean": 0.01,
           "std_dev": null,
           "skewness": null
+        },
+        {
+          "timestamp": "2026-12-15T03:00:06.286701+00:00",
+          "implied_mean": 0.01,
+          "std_dev": null,
+          "skewness": null
         }
       ],
       "distribution": [],
@@ -1038,19 +1050,13 @@
       "meetings": [
         {
           "contract_series": "KXFEDDECISION-27JAN",
-          "latest_run": "2026-12-14T21:00:04.539446+00:00",
-          "implied_mean": 0.82,
+          "latest_run": "2026-12-15T03:00:06.286701+00:00",
+          "implied_mean": 0.78,
           "std_dev": null,
           "skewness": null,
-          "market_volume_usd": 2942071.0,
+          "market_volume_usd": 2958651.0,
           "days_to_event": 43,
           "trend": [
-            {
-              "timestamp": "2026-12-01T03:00:05.134130+00:00",
-              "implied_mean": 0.54,
-              "std_dev": null,
-              "skewness": null
-            },
             {
               "timestamp": "2026-12-01T09:00:04.151848+00:00",
               "implied_mean": 0.55,
@@ -1380,14 +1386,20 @@
               "implied_mean": 0.82,
               "std_dev": null,
               "skewness": null
+            },
+            {
+              "timestamp": "2026-12-15T03:00:06.286701+00:00",
+              "implied_mean": 0.78,
+              "std_dev": null,
+              "skewness": null
             }
           ],
           "distribution": [
             {
               "label": "Hike 25bps",
               "strike": null,
-              "probability": 0.82,
-              "yes_price": 0.82,
+              "probability": 0.78,
+              "yes_price": 0.78,
               "volume": 0
             },
             {
@@ -1408,19 +1420,13 @@
         },
         {
           "contract_series": "KXFEDDECISION-27MAR",
-          "latest_run": "2026-12-14T21:00:04.539446+00:00",
-          "implied_mean": 0.58,
+          "latest_run": "2026-12-15T03:00:06.286701+00:00",
+          "implied_mean": 0.57,
           "std_dev": null,
           "skewness": null,
-          "market_volume_usd": 234919.0,
+          "market_volume_usd": 237599.0,
           "days_to_event": 92,
           "trend": [
-            {
-              "timestamp": "2026-12-01T03:00:05.134130+00:00",
-              "implied_mean": 0.56,
-              "std_dev": null,
-              "skewness": null
-            },
             {
               "timestamp": "2026-12-01T09:00:04.151848+00:00",
               "implied_mean": 0.52,
@@ -1750,39 +1756,45 @@
               "implied_mean": 0.58,
               "std_dev": null,
               "skewness": null
+            },
+            {
+              "timestamp": "2026-12-15T03:00:06.286701+00:00",
+              "implied_mean": 0.57,
+              "std_dev": null,
+              "skewness": null
             }
           ],
           "distribution": [
             {
               "label": "Hike 25bps",
               "strike": null,
-              "probability": 0.58,
-              "yes_price": 0.58,
+              "probability": 0.57,
+              "yes_price": 0.57,
               "volume": 0
             },
             {
               "label": "Fed maintains rate",
               "strike": null,
-              "probability": 0.39,
-              "yes_price": 0.39,
+              "probability": 0.4,
+              "yes_price": 0.4,
               "volume": 0
             },
             {
               "label": "Cut 25bps",
               "strike": null,
-              "probability": 0.03,
-              "yes_price": 0.03,
+              "probability": 0.06,
+              "yes_price": 0.06,
               "volume": 0
             }
           ]
         },
         {
           "contract_series": "KXFEDDECISION-27APR",
-          "latest_run": "2026-12-14T21:00:04.539446+00:00",
+          "latest_run": "2026-12-15T03:00:06.286701+00:00",
           "implied_mean": 0.68,
           "std_dev": null,
           "skewness": null,
-          "market_volume_usd": 393933.0,
+          "market_volume_usd": 393962.0,
           "days_to_event": 134,
           "trend": [
             {
@@ -1910,6 +1922,12 @@
               "implied_mean": 0.68,
               "std_dev": null,
               "skewness": null
+            },
+            {
+              "timestamp": "2026-12-15T03:00:06.286701+00:00",
+              "implied_mean": 0.68,
+              "std_dev": null,
+              "skewness": null
             }
           ],
           "distribution": [
@@ -1930,8 +1948,8 @@
             {
               "label": "Cut 25bps",
               "strike": null,
-              "probability": 0.14,
-              "yes_price": 0.14,
+              "probability": 0.13,
+              "yes_price": 0.13,
               "volume": 0
             }
           ]
@@ -1949,11 +1967,11 @@
     },
     "Payrolls": {
       "contract_series": "KXPAYROLLS-26DEC",
-      "latest_run": "2026-12-14T21:00:04.539446+00:00",
-      "implied_mean": 78750.0,
-      "std_dev": 77751.6077,
-      "skewness": -0.4043,
-      "market_volume_usd": 15574.0,
+      "latest_run": "2026-12-15T03:00:06.286701+00:00",
+      "implied_mean": 79000.0,
+      "std_dev": 77819.5027,
+      "skewness": -0.4141,
+      "market_volume_usd": 15626.0,
       "days_to_event": 24,
       "trend": [
         {
@@ -2207,6 +2225,12 @@
           "implied_mean": 78750.0,
           "std_dev": 77751.6077,
           "skewness": -0.4043
+        },
+        {
+          "timestamp": "2026-12-15T03:00:06.286701+00:00",
+          "implied_mean": 79000.0,
+          "std_dev": 77819.5027,
+          "skewness": -0.4141
         }
       ],
       "distribution": [
@@ -2246,6 +2270,211 @@
     }
   },
   "accuracy": {
+    "Core_CPI_MoM": {
+      "label": "Core CPI (MoM)",
+      "release_count": 9,
+      "mae": 0.08327777777777777,
+      "rmse": 0.10287913620684548,
+      "fed_paper_mae": 0.07,
+      "releases": [
+        {
+          "release_date": "2026-12-09",
+          "run_date": "2026-12-14",
+          "contract_series": "KXCPICORE-26NOV",
+          "kalshi_implied_mean": 0.1911,
+          "actual_value": 0.2448,
+          "error": -0.0537,
+          "abs_error": 0.0537,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-11-09",
+          "run_date": "2026-11-16",
+          "contract_series": "KXCPICORE-26OCT",
+          "kalshi_implied_mean": 0.1907,
+          "actual_value": 0.2963,
+          "error": -0.1056,
+          "abs_error": 0.1056,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-10-13",
+          "run_date": "2026-10-19",
+          "contract_series": "KXCPICORE-26SEP",
+          "kalshi_implied_mean": 0.1757,
+          "actual_value": 0.3348,
+          "error": -0.1591,
+          "abs_error": 0.1591,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-09-10",
+          "run_date": "2026-09-14",
+          "contract_series": "KXCPICORE-26AUG",
+          "kalshi_implied_mean": 0.1955,
+          "actual_value": 0.2898,
+          "error": -0.0943,
+          "abs_error": 0.0943,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-08-11",
+          "run_date": "2026-08-17",
+          "contract_series": "KXCPICORE-26JUL",
+          "kalshi_implied_mean": 0.1531,
+          "actual_value": 0.2154,
+          "error": -0.0623,
+          "abs_error": 0.0623,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-07-13",
+          "run_date": "2026-07-16",
+          "contract_series": "KXCPICORE-26JUN",
+          "kalshi_implied_mean": 0.1837,
+          "actual_value": -0.0167,
+          "error": 0.2004,
+          "abs_error": 0.2004,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-06-09",
+          "run_date": "2026-06-15",
+          "contract_series": "KXCPICORE-26MAY",
+          "kalshi_implied_mean": 0.2133,
+          "actual_value": 0.2081,
+          "error": 0.0052,
+          "abs_error": 0.0052,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-05-11",
+          "run_date": "2026-06-01",
+          "contract_series": "KXCPICORE-26APR",
+          "kalshi_implied_mean": 0.3251,
+          "actual_value": 0.3765,
+          "error": -0.0514,
+          "abs_error": 0.0514,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-04-09",
+          "run_date": "2026-06-01",
+          "contract_series": "KXCPICORE-26MAR",
+          "kalshi_implied_mean": 0.2133,
+          "actual_value": 0.1958,
+          "error": 0.0175,
+          "abs_error": 0.0175,
+          "days_before": 3,
+          "readings_in_window": 6
+        }
+      ]
+    },
+    "CPI": {
+      "label": "CPI (YoY)",
+      "release_count": 8,
+      "mae": 0.0916625,
+      "rmse": 0.12520188197467322,
+      "fed_paper_mae": 0.069,
+      "releases": [
+        {
+          "release_date": "2026-12-09",
+          "run_date": "2026-12-14",
+          "contract_series": "KXCPIYOY-26NOV",
+          "kalshi_implied_mean": 3.6347,
+          "actual_value": 3.7325,
+          "error": -0.0978,
+          "abs_error": 0.0978,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-10-13",
+          "run_date": "2026-10-19",
+          "contract_series": "KXCPIYOY-26SEP",
+          "kalshi_implied_mean": 3.6012,
+          "actual_value": 3.7173,
+          "error": -0.1161,
+          "abs_error": 0.1161,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-09-10",
+          "run_date": "2026-09-14",
+          "contract_series": "KXCPIYOY-26AUG",
+          "kalshi_implied_mean": 3.3347,
+          "actual_value": 3.353,
+          "error": -0.0183,
+          "abs_error": 0.0183,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-08-11",
+          "run_date": "2026-08-17",
+          "contract_series": "KXCPIYOY-26JUL",
+          "kalshi_implied_mean": 3.3368,
+          "actual_value": 3.3039,
+          "error": 0.0329,
+          "abs_error": 0.0329,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-07-13",
+          "run_date": "2026-07-16",
+          "contract_series": "KXCPIYOY-26JUN",
+          "kalshi_implied_mean": 3.7469,
+          "actual_value": 3.4635,
+          "error": 0.2834,
+          "abs_error": 0.2834,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-06-09",
+          "run_date": "2026-06-15",
+          "contract_series": "KXCPIYOY-26MAY",
+          "kalshi_implied_mean": 4.1887,
+          "actual_value": 4.1666,
+          "error": 0.0221,
+          "abs_error": 0.0221,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-05-11",
+          "run_date": "2026-06-01",
+          "contract_series": "KXCPIYOY-26APR",
+          "kalshi_implied_mean": 3.6391,
+          "actual_value": 3.7792,
+          "error": -0.1401,
+          "abs_error": 0.1401,
+          "days_before": 3,
+          "readings_in_window": 12
+        },
+        {
+          "release_date": "2026-04-09",
+          "run_date": "2026-06-01",
+          "contract_series": "KXCPIYOY-26MAR",
+          "kalshi_implied_mean": 3.2634,
+          "actual_value": 3.286,
+          "error": -0.0226,
+          "abs_error": 0.0226,
+          "days_before": 3,
+          "readings_in_window": 7
+        }
+      ]
+    },
     "Payrolls": {
       "label": "Payrolls",
       "release_count": 8,
@@ -2343,103 +2572,6 @@
         }
       ]
     },
-    "Core_CPI_MoM": {
-      "label": "Core CPI (MoM)",
-      "release_count": 8,
-      "mae": 0.086975,
-      "rmse": 0.10745543262208757,
-      "fed_paper_mae": 0.07,
-      "releases": [
-        {
-          "release_date": "2026-11-09",
-          "run_date": "2026-11-16",
-          "contract_series": "KXCPICORE-26OCT",
-          "kalshi_implied_mean": 0.1907,
-          "actual_value": 0.2963,
-          "error": -0.1056,
-          "abs_error": 0.1056,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-10-13",
-          "run_date": "2026-10-19",
-          "contract_series": "KXCPICORE-26SEP",
-          "kalshi_implied_mean": 0.1757,
-          "actual_value": 0.3348,
-          "error": -0.1591,
-          "abs_error": 0.1591,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-09-10",
-          "run_date": "2026-09-14",
-          "contract_series": "KXCPICORE-26AUG",
-          "kalshi_implied_mean": 0.1955,
-          "actual_value": 0.2898,
-          "error": -0.0943,
-          "abs_error": 0.0943,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-08-11",
-          "run_date": "2026-08-17",
-          "contract_series": "KXCPICORE-26JUL",
-          "kalshi_implied_mean": 0.1531,
-          "actual_value": 0.2154,
-          "error": -0.0623,
-          "abs_error": 0.0623,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-07-13",
-          "run_date": "2026-07-16",
-          "contract_series": "KXCPICORE-26JUN",
-          "kalshi_implied_mean": 0.1837,
-          "actual_value": -0.0167,
-          "error": 0.2004,
-          "abs_error": 0.2004,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-06-09",
-          "run_date": "2026-06-15",
-          "contract_series": "KXCPICORE-26MAY",
-          "kalshi_implied_mean": 0.2133,
-          "actual_value": 0.2081,
-          "error": 0.0052,
-          "abs_error": 0.0052,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-05-11",
-          "run_date": "2026-06-01",
-          "contract_series": "KXCPICORE-26APR",
-          "kalshi_implied_mean": 0.3251,
-          "actual_value": 0.3765,
-          "error": -0.0514,
-          "abs_error": 0.0514,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-04-09",
-          "run_date": "2026-06-01",
-          "contract_series": "KXCPICORE-26MAR",
-          "kalshi_implied_mean": 0.2133,
-          "actual_value": 0.1958,
-          "error": 0.0175,
-          "abs_error": 0.0175,
-          "days_before": 3,
-          "readings_in_window": 6
-        }
-      ]
-    },
     "GDP": {
       "label": "GDP Growth",
       "release_count": 3,
@@ -2479,92 +2611,6 @@
           "abs_error": 0.3556,
           "days_before": 3,
           "readings_in_window": 12
-        }
-      ]
-    },
-    "CPI": {
-      "label": "CPI (YoY)",
-      "release_count": 7,
-      "mae": 0.09078571428571428,
-      "rmse": 0.1286408344411458,
-      "fed_paper_mae": 0.069,
-      "releases": [
-        {
-          "release_date": "2026-10-13",
-          "run_date": "2026-10-19",
-          "contract_series": "KXCPIYOY-26SEP",
-          "kalshi_implied_mean": 3.6012,
-          "actual_value": 3.7173,
-          "error": -0.1161,
-          "abs_error": 0.1161,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-09-10",
-          "run_date": "2026-09-14",
-          "contract_series": "KXCPIYOY-26AUG",
-          "kalshi_implied_mean": 3.3347,
-          "actual_value": 3.353,
-          "error": -0.0183,
-          "abs_error": 0.0183,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-08-11",
-          "run_date": "2026-08-17",
-          "contract_series": "KXCPIYOY-26JUL",
-          "kalshi_implied_mean": 3.3368,
-          "actual_value": 3.3039,
-          "error": 0.0329,
-          "abs_error": 0.0329,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-07-13",
-          "run_date": "2026-07-16",
-          "contract_series": "KXCPIYOY-26JUN",
-          "kalshi_implied_mean": 3.7469,
-          "actual_value": 3.4635,
-          "error": 0.2834,
-          "abs_error": 0.2834,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-06-09",
-          "run_date": "2026-06-15",
-          "contract_series": "KXCPIYOY-26MAY",
-          "kalshi_implied_mean": 4.1887,
-          "actual_value": 4.1666,
-          "error": 0.0221,
-          "abs_error": 0.0221,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-05-11",
-          "run_date": "2026-06-01",
-          "contract_series": "KXCPIYOY-26APR",
-          "kalshi_implied_mean": 3.6391,
-          "actual_value": 3.7792,
-          "error": -0.1401,
-          "abs_error": 0.1401,
-          "days_before": 3,
-          "readings_in_window": 12
-        },
-        {
-          "release_date": "2026-04-09",
-          "run_date": "2026-06-01",
-          "contract_series": "KXCPIYOY-26MAR",
-          "kalshi_implied_mean": 3.2634,
-          "actual_value": 3.286,
-          "error": -0.0226,
-          "abs_error": 0.0226,
-          "days_before": 3,
-          "readings_in_window": 7
         }
       ]
     }
