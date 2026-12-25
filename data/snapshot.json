@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T03:00:07.973623+00:00",
+  "generated_at": "2026-12-25T09:00:04.890759+00:00",
   "trend_days": 14,
   "markets": {
     "CPI": {
       "contract_series": "KXCPIYOY-26DEC",
-      "latest_run": "2026-12-25T03:00:03.727153+00:00",
-      "implied_mean": 3.2865,
-      "std_dev": 0.1995,
-      "skewness": 6.3263,
-      "market_volume_usd": 1505207.0,
+      "latest_run": "2026-12-25T09:00:00.868901+00:00",
+      "implied_mean": 3.2845,
+      "std_dev": 0.2028,
+      "skewness": 6.0154,
+      "market_volume_usd": 1507124.0,
       "days_to_event": 19,
       "trend": [
         {
@@ -346,6 +346,12 @@
           "implied_mean": 3.2865,
           "std_dev": 0.1995,
           "skewness": 6.3263
+        },
+        {
+          "timestamp": "2026-12-25T09:00:00.868901+00:00",
+          "implied_mean": 3.2845,
+          "std_dev": 0.2028,
+          "skewness": 6.0154
         }
       ],
       "distribution": [
@@ -359,15 +365,15 @@
         {
           "label": "3.3%\u20133.4%",
           "strike": 3.3,
-          "probability": 0.3,
+          "probability": 0.29,
           "yes_price": 0.36,
           "volume": 0
         },
         {
           "label": "3.1%\u20133.2%",
           "strike": 3.1,
-          "probability": 0.15,
-          "yes_price": 0.96,
+          "probability": 0.12,
+          "yes_price": 0.93,
           "volume": 0
         }
       ],
@@ -377,11 +383,11 @@
     },
     "Core_CPI_MoM": {
       "contract_series": "KXCPICORE-26DEC",
-      "latest_run": "2026-12-25T03:00:03.727153+00:00",
-      "implied_mean": 0.1355,
-      "std_dev": 0.1269,
-      "skewness": 3.0285,
-      "market_volume_usd": 349053.0,
+      "latest_run": "2026-12-25T09:00:00.868901+00:00",
+      "implied_mean": 0.1345,
+      "std_dev": 0.1272,
+      "skewness": 3.0294,
+      "market_volume_usd": 349273.0,
       "days_to_event": 19,
       "trend": [
         {
@@ -719,20 +725,26 @@
           "implied_mean": 0.1355,
           "std_dev": 0.1269,
           "skewness": 3.0285
+        },
+        {
+          "timestamp": "2026-12-25T09:00:00.868901+00:00",
+          "implied_mean": 0.1345,
+          "std_dev": 0.1272,
+          "skewness": 3.0294
         }
       ],
       "distribution": [
         {
           "label": "0.1%\u20130.2%",
           "strike": 0.1,
-          "probability": 0.41,
-          "yes_price": 0.63,
+          "probability": 0.4,
+          "yes_price": 0.62,
           "volume": 0
         },
         {
           "label": "0%\u20130.1%",
           "strike": 0.0,
-          "probability": 0.28,
+          "probability": 0.29,
           "yes_price": 0.91,
           "volume": 0
         },
@@ -750,11 +762,11 @@
     },
     "GDP": {
       "contract_series": "KXGDP-27JAN28",
-      "latest_run": "2026-12-25T03:00:03.727153+00:00",
-      "implied_mean": 1.6675,
-      "std_dev": 1.0488,
-      "skewness": -0.0849,
-      "market_volume_usd": 126861.0,
+      "latest_run": "2026-12-25T09:00:00.868901+00:00",
+      "implied_mean": 1.6575,
+      "std_dev": 1.0456,
+      "skewness": -0.0604,
+      "market_volume_usd": 127050.0,
       "days_to_event": 34,
       "trend": [
         {
@@ -1092,13 +1104,19 @@
           "implied_mean": 1.6675,
           "std_dev": 1.0488,
           "skewness": -0.0849
+        },
+        {
+          "timestamp": "2026-12-25T09:00:00.868901+00:00",
+          "implied_mean": 1.6575,
+          "std_dev": 1.0456,
+          "skewness": -0.0604
         }
       ],
       "distribution": [
         {
           "label": "1.5%\u20132%",
           "strike": 1.5,
-          "probability": 0.17,
+          "probability": 0.19,
           "yes_price": 0.57,
           "volume": 0
         },
@@ -1110,10 +1128,10 @@
           "volume": 0
         },
         {
-          "label": "2%\u20132.5%",
-          "strike": 2.0,
+          "label": "2.5%\u20133%",
+          "strike": 2.5,
           "probability": 0.15,
-          "yes_price": 0.4,
+          "yes_price": 0.25,
           "volume": 0
         }
       ],
@@ -1123,7 +1141,7 @@
     },
     "Recession": {
       "contract_series": "KXNBERRECESSQ",
-      "latest_run": "2026-12-25T03:00:03.727153+00:00",
+      "latest_run": "2026-12-25T09:00:00.868901+00:00",
       "implied_mean": 0.045,
       "std_dev": null,
       "skewness": null,
@@ -1465,6 +1483,12 @@
           "implied_mean": 0.045,
           "std_dev": null,
           "skewness": null
+        },
+        {
+          "timestamp": "2026-12-25T09:00:00.868901+00:00",
+          "implied_mean": 0.045,
+          "std_dev": null,
+          "skewness": null
         }
       ],
       "distribution": [],
@@ -1478,11 +1502,11 @@
       "meetings": [
         {
           "contract_series": "KXFEDDECISION-27JAN",
-          "latest_run": "2026-12-25T03:00:03.727153+00:00",
-          "implied_mean": 0.87,
+          "latest_run": "2026-12-25T09:00:00.868901+00:00",
+          "implied_mean": 0.88,
           "std_dev": null,
           "skewness": null,
-          "market_volume_usd": 5594854.0,
+          "market_volume_usd": 5671563.0,
           "days_to_event": 33,
           "trend": [
             {
@@ -1820,39 +1844,45 @@
               "implied_mean": 0.87,
               "std_dev": null,
               "skewness": null
+            },
+            {
+              "timestamp": "2026-12-25T09:00:00.868901+00:00",
+              "implied_mean": 0.88,
+              "std_dev": null,
+              "skewness": null
             }
           ],
           "distribution": [
             {
               "label": "Hike 25bps",
               "strike": null,
-              "probability": 0.87,
-              "yes_price": 0.87,
+              "probability": 0.88,
+              "yes_price": 0.88,
               "volume": 0
             },
             {
               "label": "Fed maintains rate",
               "strike": null,
-              "probability": 0.13,
-              "yes_price": 0.13,
+              "probability": 0.11,
+              "yes_price": 0.11,
               "volume": 0
             },
             {
-              "label": "Hike >25bps",
+              "label": "Cut >25bps",
               "strike": null,
-              "probability": 0.02,
-              "yes_price": 0.02,
+              "probability": 0.01,
+              "yes_price": 0.01,
               "volume": 0
             }
           ]
         },
         {
           "contract_series": "KXFEDDECISION-27MAR",
-          "latest_run": "2026-12-25T03:00:03.727153+00:00",
+          "latest_run": "2026-12-25T09:00:00.868901+00:00",
           "implied_mean": 0.62,
           "std_dev": null,
           "skewness": null,
-          "market_volume_usd": 307704.0,
+          "market_volume_usd": 307719.0,
           "days_to_event": 82,
           "trend": [
             {
@@ -2190,6 +2220,12 @@
               "implied_mean": 0.62,
               "std_dev": null,
               "skewness": null
+            },
+            {
+              "timestamp": "2026-12-25T09:00:00.868901+00:00",
+              "implied_mean": 0.62,
+              "std_dev": null,
+              "skewness": null
             }
           ],
           "distribution": [
@@ -2203,8 +2239,8 @@
             {
               "label": "Fed maintains rate",
               "strike": null,
-              "probability": 0.36,
-              "yes_price": 0.36,
+              "probability": 0.35,
+              "yes_price": 0.35,
               "volume": 0
             },
             {
@@ -2218,7 +2254,7 @@
         },
         {
           "contract_series": "KXFEDDECISION-27APR",
-          "latest_run": "2026-12-25T03:00:03.727153+00:00",
+          "latest_run": "2026-12-25T09:00:00.868901+00:00",
           "implied_mean": 0.63,
           "std_dev": null,
           "skewness": null,
@@ -2560,6 +2596,12 @@
               "implied_mean": 0.63,
               "std_dev": null,
               "skewness": null
+            },
+            {
+              "timestamp": "2026-12-25T09:00:00.868901+00:00",
+              "implied_mean": 0.63,
+              "std_dev": null,
+              "skewness": null
             }
           ],
           "distribution": [
@@ -2591,11 +2633,11 @@
     },
     "Payrolls": {
       "contract_series": "KXPAYROLLS-26DEC",
-      "latest_run": "2026-12-25T03:00:03.727153+00:00",
-      "implied_mean": 74375.0,
-      "std_dev": 75215.8353,
-      "skewness": -0.1794,
-      "market_volume_usd": 26505.0,
+      "latest_run": "2026-12-25T09:00:00.868901+00:00",
+      "implied_mean": 72875.0,
+      "std_dev": 75271.4878,
+      "skewness": -0.1186,
+      "market_volume_usd": 28904.0,
       "days_to_event": 14,
       "trend": [
         {
@@ -2933,28 +2975,34 @@
           "implied_mean": 74375.0,
           "std_dev": 75215.8353,
           "skewness": -0.1794
+        },
+        {
+          "timestamp": "2026-12-25T09:00:00.868901+00:00",
+          "implied_mean": 72875.0,
+          "std_dev": 75271.4878,
+          "skewness": -0.1186
         }
       ],
       "distribution": [
         {
           "label": "75,000k\u2013100,000k jobs",
           "strike": 75000.0,
-          "probability": 0.22,
-          "yes_price": 0.54,
-          "volume": 0
-        },
-        {
-          "label": "25,000k\u201350,000k jobs",
-          "strike": 25000.0,
-          "probability": 0.15,
-          "yes_price": 0.74,
+          "probability": 0.17,
+          "yes_price": 0.49,
           "volume": 0
         },
         {
           "label": "0k\u201325,000k jobs",
           "strike": 0.0,
+          "probability": 0.16,
+          "yes_price": 0.88,
+          "volume": 0
+        },
+        {
+          "label": "25,000k\u201350,000k jobs",
+          "strike": 25000.0,
           "probability": 0.13,
-          "yes_price": 0.87,
+          "yes_price": 0.72,
           "volume": 0
         }
       ],
